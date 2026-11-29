@@ -4,3 +4,19 @@ frontend/dist
 recipe_agent/.env
 recipe_agent/.adk
 __pycache__
+
+# Secrets & local env
+.env
+*.env
+recipe_agent/.env
+frontend/.env
+
+# Dependencies & caches
+node_modules/
+frontend/node_modules/
+frontend/dist/
+.venv/
+__pycache__/
+recipe_agent/__pycache__/
+*.py[cod]
+.DS_Store

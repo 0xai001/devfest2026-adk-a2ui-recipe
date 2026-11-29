@@ -1,3 +1,9 @@
+> **Upstream Workshop Attribution:** Cloned and completed from [shangyilim/a2uirecipe](https://github.com/shangyilim/a2uirecipe) by **Lim Shang Yi** (GDE) for **Google DevFest Singapore 2026** (*Build Rich Agentic Interfaces with ADK and A2UI* — [Codelab](https://shangyilim.github.io/a2uirecipe/a2ui-recipe-codelab-cloudshell/)).
+>
+> **Completed Stages (1–4, Local / Cloud Shell):** Plain-text grounded ADK agent → Structured A2UI v1.0 JSON (`DirectJsonFormatFactory`, `A2uiRequestProcessor`, `SendA2uiToClientToolset`) → Default client renderer (`DefaultA2UIRenderer`) → Formal custom A2UI component catalog (`catalog.py` + custom React cards & cooking timers) verified across the 3-stage culinary flow.
+
+---
+
 # ADK + A2UI Recipe Codelab
 
 Interactive recipe assistant demonstrating **Agent Development Kit (ADK)** and **A2UI** (Agent-to-User Interface) powered by **Gemini 3.5 Flash-Lite**.
